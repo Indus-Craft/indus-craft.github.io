@@ -5,7 +5,6 @@
   <meta name="viewport" content="width=device-width,initial-scale=1">
   <meta name="robots" content="noindex, nofollow">
   <meta name="theme-color" content="#faf7f1">
-  <meta name="description" content="IndusCraft studies how AI agents follow industrial manuals when field conditions change. Explore the benchmark, try an inspection, and compare self-evolving workflows.">
   <title>IndusCraft: Adapting Agent Workflows to Professional Tasks with Self-Evolving Harnesses</title>
   <link rel="icon" type="image/svg+xml" href="assets/icon.svg">
   <link rel="preload" as="image" href="assets/manuals.webp">
@@ -29,7 +28,7 @@
       <h1><img src="assets/induscraft.svg" alt="IndusCraft" class="brand" width="1060" height="186">
         <span>Adapting Agent Workflows to Professional Tasks <br>with Self-Evolving Harnesses</span></h1>
       <div class="actions">
-        <button class="btn primary" data-open="abstract"><svg class="icon"><use href="#document"/></svg>Read abstract</button>
+        <button class="btn primary" type="button" disabled title="Coming soon"><svg class="icon"><use href="#document"/></svg>Paper</button>
         <a class="btn text-btn" href="#inspection">Try an example <svg class="icon"><use href="#down"/></svg></a>
       </div>
     </div>
@@ -330,7 +329,7 @@
       <p>We plan to release the benchmark, harness implementation and evaluation code upon paper acceptance.</p>
     </div>
     <div class="resource-list">
-      <button data-open="abstract"><svg class="icon"><use href="#document"/></svg>Paper <span>Read abstract <svg class="icon"><use href="#next"/></svg></span></button>
+      <div><svg class="icon"><use href="#document"/></svg>Paper <span>Coming soon</span></div>
       <div><svg class="icon"><use href="#code"/></svg>Code <span>Coming soon</span></div>
       <div><svg class="icon"><use href="#data"/></svg>Dataset <span>Coming soon</span></div>
     </div>
@@ -344,15 +343,6 @@
   </div>
 </footer>
 
-<dialog id="abstract" aria-labelledby="abstract-title">
-  <form method="dialog"><button class="close" aria-label="Close abstract"><svg class="icon"><use href="#close"/></svg></button></form>
-  <p class="eyebrow">IndusCraft</p><h2 id="abstract-title">Abstract</h2>
-  <p>In industrial settings, agents must not only adapt to changing conditions but also follow the specified technical requirements. Can agents correctly understand these requirements and consistently apply them in practice?</p>
-  <p>To answer this question, we built <strong>IndusCraft-Bench</strong>, a multimodal benchmark comprising 559 single-turn and 188 multi-turn questions based on technical manuals and simulated field records. Among five multimodal language models, GPT-5.6 Sol performed best, answering 84.08% of single-turn questions correctly but only 61.70% of multi-turn questions.</p>
-  <p>To this end, we introduce <strong>IndusCraft-Harness</strong>, a modular self-evolving framework that enables models to independently refine their strategies for evidence gathering, cross-turn memory, and answer verification, adapting their workflows to the demands of professional tasks. After a few rounds, multiple models achieved higher accuracy on both tasks. The largest gain for a single model was 24.47 percentage points.</p>
-  <p>We also found that one model's execution traces and the feedback it received can guide another model's self-improvement. Models can thus share domain experience even when their workflows transfer poorly.</p>
-  <!-- local-paper -->
-</dialog>
 <dialog id="figure" aria-labelledby="figure-title">
   <div class="viewer-tools">
     <h3 id="figure-title"></h3>

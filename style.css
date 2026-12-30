@@ -28,7 +28,8 @@ h1{font-size:1.72vw;letter-spacing:-.018em;line-height:1.17}
 .text-btn:hover{color:var(--blue)}
 .text-btn:hover .icon{transform:translateY(3px)}
 .primary{background:var(--blue);color:#fff;box-shadow:0 1px 2px #08142520,0 6px 16px #0a58be12}
-.primary:hover{background:#0645a4}
+.primary:not(:disabled):hover{background:#0645a4}
+.actions .primary:disabled{min-width:11em;cursor:default;background:#41658c;box-shadow:none}
 .authors{max-width:1100px;padding-block:clamp(27px,2.65vw,48px);text-align:center}
 .authors p{display:flex;flex-wrap:wrap;justify-content:center;column-gap:clamp(15px,1.9vw,32px);row-gap:.45em;font:700 clamp(17px,1.42vw,21px)/1.2 var(--serif)}
 .authors p span{white-space:nowrap}
@@ -132,7 +133,6 @@ details[open] summary::after{content:"−"}
 .resource-list>*{line-height:1.4;border-bottom:1px solid var(--line);padding:19px 0;gap:12px;width:100%;font-weight:600}
 .resource-list>*:first-child{border-top:1px solid var(--line)}
 .resource-list>*>span{margin-left:auto;font-size:14px;color:#617285;display:inline-flex;align-items:center;gap:6px;font-weight:500}
-.resource-list>button>span,.resource-list>button:hover{color:var(--blue)}
 footer{border-top:1px solid var(--line);padding:27px 0;color:var(--muted);font-size:13px}
 footer .wrap{gap:20px}
 footer p:first-child{font-weight:600}
@@ -140,9 +140,6 @@ footer a{transform:rotate(180deg);color:#163755;border:1px solid var(--line);bor
 dialog{border:0;padding:40px;border-radius:18px;box-shadow:0 18px 72px #02182a35;color:var(--ink);width:min(700px,92vw);max-height:88dvh}
 dialog::backdrop{background:#0d213ab5;backdrop-filter:blur(3px)}
 body:has(dialog[open]){overflow:hidden}
-dialog h2{font-size:36px;margin-bottom:20px}
-dialog p:not(.eyebrow){color:#334b62;margin-top:15px;line-height:1.65}
-dialog a{margin-top:20px}
 .close{position:absolute;top:12px;right:12px;width:40px;height:40px;border-radius:50%;display:grid;place-items:center;background:#eef4fa}
 .close:hover{color:var(--blue)}
 #figure{width:min(95vw,1600px);padding:0 20px 20px;overflow:hidden}
